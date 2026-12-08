@@ -5,6 +5,7 @@ mod always_trust;
 mod anonymise_file_names;
 mod better_nsfw_tag;
 mod clear_urls;
+mod fake_nitro;
 mod game_activity_toggle;
 mod member_count;
 mod message_logger;
@@ -25,6 +26,7 @@ pub use always_trust::AlwaysTrust;
 pub use anonymise_file_names::AnonymiseFileNames;
 pub use better_nsfw_tag::BetterNsfwTag;
 pub use clear_urls::ClearUrls;
+pub use fake_nitro::FakeNitro;
 pub use game_activity_toggle::GameActivityToggle;
 pub use member_count::MemberCount;
 pub use message_logger::MessageLogger;
@@ -47,6 +49,7 @@ pub fn builtin() -> Vec<Box<dyn Plugin>> {
     vec![
         Box::new(MessageLogger),
         Box::new(ClearUrls),
+        Box::new(FakeNitro),
         Box::new(MessageSelect),
         Box::new(SilentTyping),
         Box::new(NoReplyMention),
